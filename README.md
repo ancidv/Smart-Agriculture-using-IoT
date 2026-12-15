@@ -1,5 +1,6 @@
 # Smart-Agriculture-using-IoT
 Research report on smart agriculture using IoT.
+
 About the Research:
 
 This research report explores the role of Internet of Things (IoT) technology in transforming traditional agriculture into smart and efficient farming practices.
